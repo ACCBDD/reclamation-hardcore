@@ -1,18 +1,13 @@
-# Reclamation - Hardcore Edition 1.1.0
+# Reclamation - Hardcore Edition 1.1.1
 
 ## Added
-* Marimorphosis recipes for create stones (they still don't produce ores)
-* Mods
-    * JAOPCA
-* Several metal bees have effects that convert surrounding stone into create orestones
+* Fluid comb processing in basins - #35
+* New higher success chance more complex precision mechanism recipe - #36
 
 ## Changed
-* Melon Juice now gives sugars 
+* Precision mechanism original recipe uses lead nuggets instead - #36
 
 ## Fixed
-* Petal Apothecary launders water - #34
-* Add supplementaries signposts to via romana - #33
-* Ice doesn't need silk touch - #32
-* Various foods missing effects - #31
-* Pure daisy quest text incorrectly stating you can freeze water
-* Crushed silver has no processing recipes
+* Plains and Desert Island ritual tablets blacklisted from trades
+* Crash when specific bees had no stone to convert - #38
+* Heretics robes added to armor tags - #37

@@ -771,6 +771,45 @@ ServerEvents.recipes(event => {
         ]
     })
 
+    event.custom({
+        "type": "create:compacting",
+        "heatRequirement": "superheated",
+        "ingredients": [
+            {
+                "item": "complicated_bees:comb",
+                "nbt": {
+                    "comb_type": "reclamation:water"
+                }
+            }
+        ],
+        "results": [
+            {
+                "amount": 1000,
+                "fluid": "minecraft:water",
+                "nbt": "{Purity:3}"
+            }
+        ]
+    })
+
+    event.custom({
+        "type": "create:compacting",
+        "heatRequirement": "superheated",
+        "ingredients": [
+            {
+                "item": "complicated_bees:comb",
+                "nbt": {
+                    "comb_type": "reclamation:lava"
+                }
+            }
+        ],
+        "results": [
+            {
+                "amount": 1000,
+                "fluid": "minecraft:lava"
+            }
+        ]
+    })
+
     //biome bottle
     event.shaped('4x reclamation_util:empty_biome_bottle', [
         ' A ',

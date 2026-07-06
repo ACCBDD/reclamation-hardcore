@@ -288,4 +288,198 @@ ServerEvents.recipes(event => {
         },
         "result": "embers:silver_ingot"
     })
+
+    event.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
+    event.custom({
+        "type": "create:sequenced_assembly",
+        "ingredient": {
+            "tag": "forge:plates/gold"
+        },
+        "loops": 5,
+        "results": [
+            {
+                "chance": 120.0,
+                "item": "create:precision_mechanism"
+            },
+            {
+                "chance": 8.0,
+                "item": "create:golden_sheet"
+            },
+            {
+                "chance": 8.0,
+                "item": "create:andesite_alloy"
+            },
+            {
+                "chance": 5.0,
+                "item": "create:cogwheel"
+            },
+            {
+                "chance": 3.0,
+                "item": "minecraft:gold_nugget"
+            },
+            {
+                "chance": 2.0,
+                "item": "create:shaft"
+            },
+            {
+                "chance": 2.0,
+                "item": "create:crushed_raw_gold"
+            },
+            {
+                "item": "embers:lead_ingot"
+            },
+            {
+                "item": "minecraft:clock"
+            }
+        ],
+        "sequence": [
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "create:cogwheel"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            },
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "create:large_cogwheel"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            },
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "embers:lead_nugget"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            }
+        ],
+        "transitionalItem": {
+            "item": "create:incomplete_precision_mechanism"
+        }
+    })
+
+    event.custom({
+        "type": "create:sequenced_assembly",
+        "ingredient": {
+            "item": "embers:silver_plate"
+        },
+        "loops": 2,
+        "results": [
+            {
+                "chance": 95.0,
+                "item": "create:precision_mechanism"
+            },
+            {
+                "chance": 2,
+                "item": "embers:lead_nugget"
+            },
+            {
+                "chance": 1,
+                "item": "create:zinc_nugget"
+            },
+            {
+                "chance": 1,
+                "item": "create:brass_ingot"
+            },
+            {
+                "chance": 1,
+                "item": "minecraft:clock"
+            }
+        ],
+        "sequence": [
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "create:zinc_nugget"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            },
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "botania:mana_powder"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            },
+            {
+                "type": "create:deploying",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    },
+                    {
+                        "item": "create:brass_nugget"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            },
+            {
+                "type": "create:pressing",
+                "ingredients": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ],
+                "results": [
+                    {
+                        "item": "create:incomplete_precision_mechanism"
+                    }
+                ]
+            }
+        ],
+        "transitionalItem": {
+            "item": "create:incomplete_precision_mechanism"
+        }
+    })
 })
