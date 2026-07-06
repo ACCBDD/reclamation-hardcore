@@ -776,6 +776,7 @@ ServerEvents.recipes(event => {
         "heatRequirement": "superheated",
         "ingredients": [
             {
+                "type": "forge:nbt",
                 "item": "complicated_bees:comb",
                 "nbt": {
                     "comb_type": "reclamation:water"
@@ -796,6 +797,7 @@ ServerEvents.recipes(event => {
         "heatRequirement": "superheated",
         "ingredients": [
             {
+                "type": "forge:nbt",
                 "item": "complicated_bees:comb",
                 "nbt": {
                     "comb_type": "reclamation:lava"
