@@ -153,8 +153,14 @@
 			tasks: [
 				{
 					id: "5FDA8F0AB90A9B3A"
-					item: "botania:apothecary_default"
 					type: "item"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "reclamation:apothecary"
+						}
+					}
 				}
 				{
 					id: "7E43E7CA766C63FB"
