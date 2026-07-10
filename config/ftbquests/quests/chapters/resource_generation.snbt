@@ -2262,11 +2262,19 @@
 				}
 			}
 			id: "461539925AC29F1E"
-			rewards: [{
-				id: "3446AF546C6F329F"
-				type: "xp"
-				xp: 500
-			}]
+			rewards: [
+				{
+					id: "3446AF546C6F329F"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 8
+					id: "5E61D46ADD65C1D7"
+					item: "mekanism:fluorite_gem"
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "70F202CD1B7CBCB4"
 				item: {
