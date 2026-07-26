@@ -235,7 +235,7 @@ ServerEvents.recipes(event => {
         let json = recipe.json
         let input = json.get('ingredient')
         let result = json.get('result')
-        
+
         if (input && result) {
             event.custom({
                 "type": "mekanism:purifying",
@@ -255,7 +255,7 @@ ServerEvents.recipes(event => {
         let json = recipe.json
         let input = json.get('ingredient')
         let result = json.get('result')
-        
+
         if (input && result) {
             event.custom({
                 "type": "mekanism:injecting",
@@ -330,15 +330,12 @@ ServerEvents.recipes(event => {
 
     event.custom({
         "type": "mekanism:gas_conversion",
-        "input":
-        {
-            "ingredient":
-            {
+        "input": {
+            "ingredient": {
                 "item": "theurgy:mercury_shard"
             }
         },
-        "output":
-        {
+        "output": {
             "amount": 100,
             "gas": "reclamation:mercury"
         }
@@ -346,16 +343,46 @@ ServerEvents.recipes(event => {
 
     event.custom({
         "type": "mekanism:gas_conversion",
-        "input":
-        {
-            "ingredient":
-            {
+        "input": {
+            "ingredient": {
                 "item": "theurgy:sal_ammoniac_crystal"
             }
         },
-        "output":
-        {
+        "output": {
             "amount": 200,
+            "gas": "reclamation:sal_ammoniac"
+        }
+    })
+
+    event.custom({
+        "type": "mekanism:oxidizing",
+        "input": {
+            "ingredient": {
+                "item": "theurgy:sal_ammoniac_crystal"
+            }
+        },
+        "output": {
+            "amount": 1000,
+            "gas": "reclamation:sal_ammoniac"
+        }
+    })
+
+    event.custom({
+        "type": "mekanism:rotary",
+        "fluidInput": {
+            "amount": 2,
+            "fluid": "theurgy:sal_ammoniac"
+        },
+        "fluidOutput":{
+            "amount": 1,
+            "fluid": "theurgy:sal_ammoniac"
+        },
+        "gasInput":{
+            "amount": 1,
+            "gas": "reclamation:sal_ammoniac"
+        },
+        "gasOutput": {
+            "amount": 2,
             "gas": "reclamation:sal_ammoniac"
         }
     })

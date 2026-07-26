@@ -1113,13 +1113,13 @@
     "curseForgeHash": 2823168574,
     "modrinthHash": "e5b7ac2e58ef763d67ff9ab1c3a455707b77be50"
   },
-  "reclamation_util-1.20.1-1.0.42.jar": {
-    "jarName": "reclamation_util-1.20.1-1.0.42.jar",
+  "reclamation_util-1.20.1-1.0.46.jar": {
+    "jarName": "reclamation_util-1.20.1-1.0.46.jar",
     "modId": "reclamation_util",
     "name": "reclamation_util",
-    "version": "1.0.42",
-    "curseForgeHash": 3879002030,
-    "modrinthHash": "c067aea44a6175c41d2c1991d0b1fe28a96df03a"
+    "version": "1.0.46",
+    "curseForgeHash": 1157771604,
+    "modrinthHash": "d8df72b1d4539dc52420259be6b6ca81721179be"
   },
   "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
     "jarName": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
@@ -1273,13 +1273,13 @@
     "curseForgeHash": 1988549846,
     "modrinthHash": "326d65a29981de28016e3828370d68a8f63e1798"
   },
-  "theurgy-1.20.1-1.28.0.jar": {
-    "jarName": "theurgy-1.20.1-1.28.0.jar",
+  "theurgy-1.20.1-1.29.0.jar": {
+    "jarName": "theurgy-1.20.1-1.29.0.jar",
     "modId": "theurgy",
     "name": "Theurgy",
-    "version": "1.28.0",
-    "curseForgeHash": 372771481,
-    "modrinthHash": "6e99dbc5c7b4dea392210b95ba8073e33696aee5"
+    "version": "1.29.0",
+    "curseForgeHash": 3987519809,
+    "modrinthHash": "4a9c4037e2a49b7bf6a838324d6b744ad115d23d"
   },
   "theurgy_kubejs-1.20.1-1.1.0.jar": {
     "jarName": "theurgy_kubejs-1.20.1-1.1.0.jar",

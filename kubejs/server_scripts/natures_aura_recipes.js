@@ -958,4 +958,19 @@ ServerEvents.recipes(event => {
         'naturesaura:token_fear',
         'naturesaura:token_joy'
     )
+
+    event.remove({id: 'naturesaura:death_ring'})
+    event.shaped('naturesaura:death_ring', [
+            'THE',
+            'IGI',
+            'BIB'
+        ], {
+            G: 'naturesaura:sky_ingot',
+            I: 'embers:dawnstone_ingot',
+            B: 'botania:ender_air_bottle',
+            T: 'naturesaura:token_terror',
+            H: '#forge:heads',
+            E: 'naturesaura:token_euphoria'
+        }
+    ).id("naturesaura:death_ring")
 })

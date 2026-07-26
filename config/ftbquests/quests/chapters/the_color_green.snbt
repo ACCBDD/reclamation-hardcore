@@ -153,7 +153,6 @@
 			tasks: [
 				{
 					id: "5FDA8F0AB90A9B3A"
-					type: "item"
 					item: {
 						Count: 1
 						id: "itemfilters:tag"
@@ -161,6 +160,7 @@
 							value: "reclamation:apothecary"
 						}
 					}
+					type: "item"
 				}
 				{
 					id: "7E43E7CA766C63FB"
@@ -1519,7 +1519,7 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["020B8F06D2C86CE3"]
+			dependencies: ["54DFF798149BE746"]
 			description: [
 				"The &6digestion vat&r lets you &6convert sulfurs between rarities!&r Place some niter and sal ammoniac (and if you're converting up, some alchemically pure gold) into it, and shift-right-click the vat to start the process! &6Four of the previous tier converts into one of the next tier, and vice versa.&r"
 				""
@@ -1549,8 +1549,8 @@
 				type: "item"
 			}]
 			title: "Alchemical Exaltation"
-			x: 1.5d
-			y: -13.0d
+			x: 4.5d
+			y: -11.0d
 		}
 		{
 			dependencies: [
@@ -2814,6 +2814,27 @@
 			title: "(almost) Free Water"
 			x: -7.5d
 			y: -2.0d
+		}
+		{
+			dependencies: ["020B8F06D2C86CE3"]
+			description: [
+				"&6Awakened tokens&r have a lot of power - so much, in fact, that you can fashion a couple of them into a &6very special ring.&r "
+				""
+				"The &6Ring of Last Chance&r works a little like you remember Totems of Undying worked; if you get close to death the ring will heal you and grant regeneration, &4shattering&r in the process."
+			]
+			id: "4ABE35AD16BAEC93"
+			rewards: [{
+				id: "10F264EFBE42086F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "53AA1DC870ED19FF"
+				item: "naturesaura:death_ring"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -13.0d
 		}
 	]
 	title: "Touching Grass"

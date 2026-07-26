@@ -1,16 +1,33 @@
-filename = 'theurgy-1.20.1-1.28.0.jar'
+filename = 'theurgy-1.20.1-1.29.0.jar'
 name = 'Theurgy'
-side = 'both'
+side = 'server'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'theurgy-1.20.1-1.29.0.jar'
 
 [download]
-hash = '6e99dbc5c7b4dea392210b95ba8073e33696aee5'
+hash = '4a9c4037e2a49b7bf6a838324d6b744ad115d23d'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7816723
+file-id = 8480174
 project-id = 430636
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '538392'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '324717'
+type = 'OPTIONAL'

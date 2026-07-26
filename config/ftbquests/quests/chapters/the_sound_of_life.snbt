@@ -211,7 +211,7 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
+			x: 1.5d
 			y: -4.0d
 		}
 		{
@@ -263,7 +263,7 @@
 				title: "Any Blood Orb"
 				type: "item"
 			}]
-			x: 1.5d
+			x: -1.5d
 			y: -4.0d
 		}
 		{
@@ -280,8 +280,8 @@
 				item: "bloodmagic:alchemytable"
 				type: "item"
 			}]
-			x: 2.5d
-			y: -4.5d
+			x: -2.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6E3C1D562EF8899E"]
@@ -321,8 +321,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -5.0d
+			x: -3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["74EFFC6EDDE055CC"]
@@ -406,7 +406,7 @@
 				type: "item"
 			}]
 			title: "Sentient Tools"
-			x: -2.5d
+			x: 2.5d
 			y: -4.0d
 		}
 		{
@@ -541,7 +541,10 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["5E16957A5151E858"]
+			dependencies: [
+				"5E16957A5151E858"
+				"6E3C1D562EF8899E"
+			]
 			description: [
 				"Alchemizing with lifeforce provides the extra punch needed to transmute base materials into &6precious gems&r using the &6Alchemical Reaction Chamber.&r"
 				""
@@ -940,7 +943,7 @@
 		{
 			dependencies: ["1FFEB5A89F1ACBEC"]
 			description: [
-				"The &6Chemical Dissolution Chamber&r is the next step in your ore processing - with the chamber as a starting point and some hydrogen chloride, it can turn 3 ore into 8 shards, which eventually get processed into ingots."
+				"The &6Chemical Injection Chamber&r is the next step in your ore processing - with the chamber as a starting point and some hydrogen chloride, it can turn 3 ore into 8 shards, which eventually get processed into ingots."
 				""
 				"To make hydrogen chloride, you'll need a renewable source of chlorine. The &6Thermal Evaporation Tower Multiblock&r can turn plain water into brine, which can then be electrolysed into chlorine."
 				""
@@ -956,7 +959,7 @@
 			tasks: [
 				{
 					id: "1DEF0E6B5E2EA645"
-					item: "mekanism:chemical_dissolution_chamber"
+					item: "mekanism:chemical_injection_chamber"
 					type: "item"
 				}
 				{
@@ -971,13 +974,11 @@
 		{
 			dependencies: ["0E50AD0D33F05A97"]
 			description: [
-				"The final refinement to your ore refinement process: the &6Chemical Washer and Crystallizer&r can wash and crystallize ore slurry, at a 3 raw ore to eventual 10 ingot ratio."
+				"The final refinement to your ore refinement process: the &6Chemical Dissolution Chamber, Washer, and Crystallizer&r can crate, wash, and crystallize ore slurry. This is capable of providing a yield of &l&620 ingots to a single ore block!&r"
 				""
 				"You'll need sulfur for sulfuric acid, which you can make through judicious application of oxygen to charcoal."
 				""
 				"Dirty ore slurry needs to be washed into clean ore slurry, then crystallized into crystals, which then get thrown into the &6Chemical Injection Chamber&r to get turned into shards, which purify into clumps, crush into dirty dust, enrich into clean dust, and then finally smelt into ingots."
-				""
-				"&7Tip: you can use the injection chamber to turn resources into sulfurs!"
 			]
 			icon: "mekanism:chemical_washer"
 			id: "3B5E9C85AC4A0165"
@@ -986,6 +987,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			size: 1.5d
 			tasks: [
 				{
 					id: "7EA89E9827E49CA2"
@@ -999,13 +1001,13 @@
 				}
 				{
 					id: "37697DBA8E936D45"
-					item: "mekanism:chemical_injection_chamber"
+					item: "mekanism:chemical_dissolution_chamber"
 					type: "item"
 				}
 			]
 			title: "REAL Ore Processing"
-			x: 2.0d
-			y: 1.0d
+			x: 1.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["574FE16E5404A3D0"]
@@ -1233,8 +1235,8 @@
 				item: "bloodmagic:incensealtar"
 				type: "item"
 			}]
-			x: 2.5d
-			y: -3.5d
+			x: -2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["22F15EC1DF24B1D8"]
@@ -2681,6 +2683,48 @@
 			}]
 			x: -10.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["0E50AD0D33F05A97"]
+			description: ["As an addition to your mechanical theurgy repertoire, you can use the injection chamber to turn resources into &6sulfurs!&r"]
+			icon: {
+				Count: 1
+				id: "theurgy:alchemical_sulfur_iron"
+				tag: {
+					"theurgy:sulfur.source.id": "#forge:ingots/iron"
+				}
+			}
+			id: "5901DF6E5FDB7B60"
+			rewards: [{
+				id: "6A4EDBEB4F4AA121"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0869F654183E2840"
+				type: "checkmark"
+			}]
+			title: "Mechanical Sulfurs"
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1FFEB5A89F1ACBEC"]
+			description: ["You can use the &6purification chamber&r to turn resources into &6mercury!&r"]
+			icon: "theurgy:mercury_shard"
+			id: "0D49F5A7E9F0CE64"
+			rewards: [{
+				id: "6F5B1D002F6629FD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "30FD475543225EFB"
+				type: "checkmark"
+			}]
+			title: "Mercury in... prograde?"
+			x: 3.5d
+			y: -1.0d
 		}
 	]
 	title: "Sounds of Life"

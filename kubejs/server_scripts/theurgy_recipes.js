@@ -214,7 +214,7 @@ ServerEvents.recipes(event => {
         'DAD',
         'BCB'
     ], {
-        B: 'embers:archaic_brick',
+        B: 'embers:copper_plate',
         S: '#theurgy:alchemical_sulfurs',
         D: 'create:golden_sheet',
         A: 'minecraft:barrel',
@@ -331,6 +331,23 @@ ServerEvents.recipes(event => {
         }
     }).id('reclamation:sal_from_water_empty')
 
+    event.custom({ //from cauldron, etc - empty tag
+        "type": "theurgy:accumulation",
+        "accumulationTime": 100,
+        "evaporant": {
+            "fluid": "minecraft:water",
+            "nbt": {}
+        },
+        "evaporantAmount": 1000,
+        "result": {
+            "Amount": 1000,
+            "FluidName": "theurgy:sal_ammoniac"
+        },
+        "solute": {
+            "tag": "forge:gems/sal_ammoniac"
+        }
+    }).id('reclamation:sal_from_crystal_empty')
+
     event.custom({ //from creative, other water sources - no tag
         "type": "theurgy:accumulation",
         "accumulationTime": 100,
@@ -344,4 +361,21 @@ ServerEvents.recipes(event => {
             "FluidName": "theurgy:sal_ammoniac"
         }
     }).id('reclamation:sal_from_water_null')
+
+    event.custom({ //from creative, other water sources - no tag
+        "type": "theurgy:accumulation",
+        "accumulationTime": 100,
+        "evaporant": {
+            "fluid": "minecraft:water",
+            "nbt": ""
+        },
+        "evaporantAmount": 1000,
+        "result": {
+            "Amount": 1000,
+            "FluidName": "theurgy:sal_ammoniac"
+        },
+        "solute": {
+            "tag": "forge:gems/sal_ammoniac"
+        }
+    }).id('reclamation:sal_from_crystal_null')
 })

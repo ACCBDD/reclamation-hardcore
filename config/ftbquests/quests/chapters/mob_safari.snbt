@@ -2479,10 +2479,10 @@
 					xp: 100
 				}
 				{
-					count: 32
-					id: "103C21559A43A592"
-					item: "minecraft:bone"
-					type: "item"
+					exclude_from_claim_all: true
+					id: "686F0538AB3B926A"
+					table_id: 7100713169476036010L
+					type: "choice"
 				}
 			]
 			tasks: [{
