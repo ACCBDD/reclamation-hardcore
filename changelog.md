@@ -17,8 +17,10 @@ Thank you @KnewOne for code wholesale essentially for the embers boiler patch
 * Lead bee quest giving mekanism lead as a reward
 * Energy cube uncraftable where it is in the quest line - [#47](https://github.com/ACCBDD/reclamation-hardcore/issues/47)
 * Alchemical niter issues - [#52](https://github.com/ACCBDD/reclamation-hardcore/issues/52)
+* Blood Magic meteors falling through blocks
 
 
 ## Updated
 * Theurgy -> 1.29.0
 * reclamation_util -> 1.0.46
+* Blood Magic -> 3.3.8-50
