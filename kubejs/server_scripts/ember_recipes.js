@@ -295,4 +295,69 @@ ServerEvents.recipes(event => {
             "fluid": "minecraft:water"
         }
     })
+
+    function bore(kind, weight) {
+        event.custom({
+            "type": "embers:boring",
+            // min and max height default to min and max integer values
+            // no dimension means every dimension
+            // no biome means every biome
+            // no chance means it'll default to "ember density"
+            "output": {
+                "item": "embers:ember_"+kind
+            },
+            "required_block": {
+                "amount": 9,
+                "block_tag": "reclamation:ember_gen" // needs to be a tag
+           },
+           "weight": weight
+        })
+    }
+
+    // 20/60/20 on bedrock
+    bore("grit",    10)
+    bore("shard",   80)
+    bore("crystal", 10)
+
+    event.custom({
+        "type": "embers:alchemy",
+        "aspects": [
+            {
+                "tag": "embers:aspectus/dawnstone"
+            },
+            {
+                "tag": "embers:aspectus/silver"
+            },
+            {
+                "tag": "embers:aspectus/lead"
+            },
+            {
+                "tag": "embers:aspectus/copper"
+            }
+        ],
+        "inputs": [
+            {
+                "item": "embers:wildfire_core"
+            },
+            {
+                "item": "embers:silver_block"
+            },
+            {
+                "item": "embers:ember_crystal_cluster"
+            },
+            {
+                "item": "embers:ember_crystal_cluster"
+            },
+            {
+                "item": "embers:dawnstone_block"
+            }
+        ],
+        "tablet": {
+            "item": "ae2:growth_accelerator"
+        },
+        "output": {
+            "count": 1,
+            "item": "kubejs:ember_generator"
+        }
+    })
 })

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "kubejs:block/ember_generator"
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "kubejs:block/ember_generator",
+        "y": 180
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "kubejs:block/ember_generator",
+        "y": 90
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "kubejs:block/ember_generator",
+        "y": 270
+      }
+    ]
+  }
+}

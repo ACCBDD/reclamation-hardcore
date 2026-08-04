@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:block/block",
+    "textures": {
+        "particle": "kubejs:block/ember_generator_top",
+        "lid": "kubejs:block/ember_generator_top",
+        "face": "kubejs:block/ember_generator",
+        "left": "kubejs:block/ember_generator_right",
+        "right": "kubejs:block/ember_generator_left"
+    },
+    "elements": [
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 16],
+            "faces": {
+                "up": {
+                    "texture": "#lid",
+                    "cullface": "up"
+                },
+                "down": {
+                    "texture": "#lid",
+                    "cullface": "down"
+                },
+                "north": {
+                    "texture": "#face",
+                    "cullface": "north"
+                },
+                "south": {
+                    "texture": "#face",
+                    "cullface": "south",
+                    "uv": [16, 0, 0, 16]
+                },
+                "east": {
+                    "texture": "#right",
+                    "cullface": "east"
+                },
+                "west": {
+                    "texture": "#left",
+                    "cullface": "west"
+                }
+            }
+        }
+    ]
+}

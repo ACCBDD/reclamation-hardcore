@@ -33,6 +33,19 @@ StartupEvents.registry('block', event => {
     .instrument('bass')
     .tagBoth('minecraft:planks')
     .tagBlock('minecraft:mineable/axe')
+
+  event.create('ember_generator')
+    .displayName('Ember Growth Chamber')
+    .mapColor('color_orange')
+    .soundType('stone')
+    .hardness(5.0)
+    .resistance(5.0)
+    .instrument('basedrum')
+    .property(BlockProperties.HORIZONTAL_FACING)
+    .placementState(event => event.set(BlockProperties.HORIZONTAL_FACING, event.getHorizontalDirection().getOpposite()))
+    .requiresTool()
+    .tagBlock('minecraft:mineable/pickaxe')
+    .tagBlock('minecraft:needs_iron_tool')
 })
 
 StartupEvents.registry('fluid', event => {
